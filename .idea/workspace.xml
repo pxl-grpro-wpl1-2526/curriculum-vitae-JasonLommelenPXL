@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ad36ecbf-9b32-4f60-8e62-6e6d56cfdf8a" name="Changes" comment="**WEB-03** Wanneer de gebruiker klikt op de profielfoto opent jouw LinkedIn-profiel in een apart tabblad van de browser.">
+    <list default="true" id="ad36ecbf-9b32-4f60-8e62-6e6d56cfdf8a" name="Changes" comment="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
@@ -89,7 +89,10 @@
       <workItem from="1764152358573" duration="21366000" />
       <workItem from="1764241924131" duration="7155000" />
       <workItem from="1765208149792" duration="446000" />
-      <workItem from="1765209002985" duration="496000" />
+      <workItem from="1765209002985" duration="7088000" />
+      <workItem from="1765286257750" duration="212000" />
+      <workItem from="1765534400690" duration="256000" />
+      <workItem from="1765736451856" duration="2807000" />
     </task>
     <task id="LOCAL-00001" summary="**WEB-01** &#9;&#10;De Vereiste inhoud is aanwezig.">
       <option name="closed" value="true" />
@@ -155,7 +158,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765208476638</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**">
+      <option name="closed" value="true" />
+      <created>1765218327775</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1765218327775</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -165,7 +176,8 @@
     <MESSAGE value="**WEB-01** &#9;&#10;De Vereiste inhoud is aanwezig." />
     <MESSAGE value="**WEB-02** Wanneer de gebruiker over de profielfoto beweegt (hover), verschijnt een schaduw achter de foto." />
     <MESSAGE value="**WEB-03** Wanneer de gebruiker klikt op de profielfoto opent jouw LinkedIn-profiel in een apart tabblad van de browser." />
-    <option name="LAST_COMMIT_MESSAGE" value="**WEB-03** Wanneer de gebruiker klikt op de profielfoto opent jouw LinkedIn-profiel in een apart tabblad van de browser." />
+    <MESSAGE value="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**" />
+    <option name="LAST_COMMIT_MESSAGE" value="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**" />
   </component>
   <component name="XDebuggerManager">
     <watches-manager>

@@ -2,32 +2,29 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-    font-family: "HelveticaNeue-Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 body {
     margin: 0;
-    font: normal 75% Arial, Helvetica, sans-serif;
+    font-size: 16px;
     background-color: #000;
-}
-
-header {
-    position: relative;
-    height: 100vh;
+    color: #fff;
 }
 
 .navbar {
     position: sticky;
     top: 0;
     width: 100%;
-    height: 5vh;
-    background-color: rgba(140, 140, 140, 0);
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.9);
     z-index: 10;
     display: flex;
     align-items: center;
     justify-content: space-between;
     font-size: 14px;
     font-weight: bold;
+    border-bottom: 1px solid rgba(0, 255, 0, 0.2);
 }
 
 .navbar > .left {
@@ -42,32 +39,23 @@ header {
     margin-right: 5%;
 }
 
-.selection:hover {
-    color: rgba(0, 200, 0, 1);
-}
-
 .navbar a {
     display: block;
     color: #f2f2f2;
     text-align: center;
     padding: 14px;
     text-decoration: none;
+    transition: color 0.3s;
 }
 
-.profielfoto {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #ffffff;
-    margin-bottom: 1rem;
-    box-shadow: none;
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
+.selection:hover,
+.navbar a:hover {
+    color: rgba(0, 200, 0, 1);
 }
 
-.profielfoto:hover {
-    box-shadow: 0 0 25px rgba(0, 255, 0, 0.8);
-    transform: scale(1.06);
+header {
+    position: relative;
+    min-height: 100vh;
 }
 
 .profiel {
@@ -83,49 +71,93 @@ header {
     z-index: 2;
 }
 
+.profielfoto {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    margin-bottom: 1rem;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.profielfoto:hover {
+    box-shadow: 0 0 25px rgba(0, 255, 0, 0.8);
+    transform: scale(1.06);
+}
+
 .profiel h1 {
     font-size: 2rem;
     margin-bottom: 0.25rem;
 }
 
-.Subtitel {
-    margin-right: 35%;
-    margin-left: 35%;
-    padding: 1%;
-    font-size: 0.8rem;
+.subtitel {
+    display: flex;
+    text-align: center;
+    color: white;
+    padding: 8px 25px;
+    font-size: 0.7rem;
     letter-spacing: 1px;
     text-transform: uppercase;
     background-color: rgba(0, 90, 0, 0.4);
     border-radius: 15px;
-    color: rgb(0, 240, 0);
+    margin-left: 42%;
+    margin-right: 42%;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.beschrijving {
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+    color: rgb(180, 180, 180);
+    margin: 20px 15% 0;
+    max-width: 700px;
 }
 
 .socials {
     margin-top: 4vh;
+    display: flex;
+    gap: 20px;
 }
 
 .media {
     color: rgba(0, 160, 0);
     background-color: transparent;
-    font-size: 4rem;
-    box-shadow: none;
-    border-color: #00AA66;
-    border-style: none;
+    font-size: 3rem;
     text-decoration: none;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.media:hover {
+    color: rgba(0, 255, 0, 1);
+    transform: scale(1.1);
+}
+
+#particles-js {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    z-index: -1;
+}
+
+canvas {
+    display: block;
 }
 
 section {
-    background-color: rgba(0, 0, 0, 1);
-    padding-top: 4%;
+    background-color: #000;
+    padding: 80px 5%;
     text-align: center;
 }
 
 .titel {
-    margin-right: 44%;
-    margin-left: 44%;
-    padding-top: 0.8%;
-    padding-bottom: 0.8%;
-    font-size: 0.7rem;
+    display: inline-block;
+    padding: 8px 20px;
+    font-size: 1.2rem;
     letter-spacing: 1px;
     background-color: rgba(0, 90, 0, 0.4);
     border-radius: 25px;
@@ -133,45 +165,54 @@ section {
     text-transform: uppercase;
 }
 
-.subtitel {
-    margin-top: 1%;
-    color: white;
-    font-size: 1.2rem;
-    font-weight: bold;
-    text-transform: uppercase;
+.subsubtitel {
+    margin-top: 15px;
+    font-size: 1rem;
+    color: rgb(180, 180, 180);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.subsubtitel {
-    margin-top: 1%;
-    margin-right: 35%;
-    margin-left: 35%;
-    font-size: 1.2rem;
-    color: rgb(180, 180, 180);
+.skills-class {
+    padding-bottom: 10vh;
 }
 
 .skills-grid {
     list-style: none;
-    margin-top: 5%;
-    margin-right: 25%;
-    margin-left: 25%;
+    margin-top: 50px;
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .skill-card {
     background: #050a12;
     border: 1px solid #1b2533;
     border-radius: 8px;
-    padding: 1.8rem 1.6rem 1.8rem;
+    padding: 30px 25px;
+    width: 300px;
     color: #ffffff;
-    box-shadow: 0 0 0 rgba(0,0,0,0);
-    transition:
-            transform 0.2s ease,
-            box-shadow 0.2s ease,
-            border-color 0.2s ease,
-            background 0.2s ease;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.skill-card .organisatie {
+    color: #00cc00;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.skill-card .periode {
+    color: #808080;
+    font-size: 0.8rem;
+    font-style: italic;
+    margin-bottom: 10px;
 }
 
 .skill-card:hover {
@@ -205,67 +246,6 @@ section {
     color: #c8d0dd;
 }
 
-/* ---- particles.js container ---- */
-
-canvas {
-    display: block;
-    vertical-align: bottom;
-}
-
-#particles-js {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: #000;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: 50% 50%;
-    z-index: -1;
-}
-
-/* ---- stats.js ---- */
-
-.count-particles {
-    background: #000022;
-    position: absolute;
-    top: 48px;
-    left: 0;
-    width: 80px;
-    color: #13E8E9;
-    font-size: .8em;
-    text-align: left;
-    text-indent: 4px;
-    line-height: 14px;
-    padding-bottom: 2px;
-    font-family: Helvetica, Arial, sans-serif;
-    font-weight: bold;
-}
-
-.js-count-particles {
-    font-size: 1.1em;
-}
-
-#stats,
-.count-particles {
-    -webkit-user-select: none;
-    user-select: none;
-}
-
-#stats {
-    border-radius: 3px 3px 0 0;
-    overflow: hidden;
-}
-
-.count-particles {
-    border-radius: 0 0 3px 3px;
-}
-
-.skills-class {
-    padding-bottom: 10vh;
-}
-
 .footer {
     background-color: #050a12;
     border-top: 1px solid rgba(0, 255, 0, 0.3);
@@ -273,12 +253,17 @@ canvas {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 1rem 4rem;
+    padding: 1.5rem 2rem;
     font-size: 0.9rem;
-    position: relative;
-    bottom: 0;
-    width: 100%;
-    z-index: 10;
+}
+
+.footer a {
+    color: #00cc00;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #00ff00;
 }
 
 @media (max-width: 575px) {
@@ -286,12 +271,23 @@ canvas {
         flex-direction: column;
         height: auto;
         text-align: center;
+        padding: 10px 0;
     }
 
-    .navbar .right {
-        flex-direction: column;
+    .navbar > .left,
+    .navbar > .right {
         margin: 0;
-        padding: 0;
+        padding: 5px 0;
+    }
+
+    .navbar > .right {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        padding: 8px 10px;
+        font-size: 12px;
     }
 
     .profielfoto {
@@ -303,26 +299,19 @@ canvas {
         font-size: 1.5rem;
     }
 
-    .Subtitel {
-        margin: 0 auto;
+    .subtitel {
         font-size: 0.7rem;
-        width: 70%;
+        padding: 6px 15px;
     }
 
-    .Beschrijving {
-        font-size: 1.2rem;
-        line-height: 1.8rem;
-        color: rgb(180, 180, 180);
-        margin-left: 10%;
-        margin-right: 10%;
+    .beschrijving {
+        font-size: 1rem;
+        margin-left: 5%;
+        margin-right: 5%;
     }
 
     .socials {
-        position: static;
         margin-top: 2rem;
-        display: flex;
-        justify-content: center;
-        gap: 1rem;
     }
 
     .media {
@@ -330,9 +319,8 @@ canvas {
     }
 
     .titel {
-        margin: 0 auto;
-        width: 80%;
         font-size: 0.6rem;
+        padding: 6px 15px;
     }
 
     .subtitel {
@@ -341,21 +329,22 @@ canvas {
 
     .subsubtitel {
         font-size: 0.9rem;
-        margin: 0 10%;
+        margin-left: 5%;
+        margin-right: 5%;
     }
 
     .skills-grid {
-        margin: 10% 5%;
-        grid-template-columns: 1fr;
+        margin-left: 5%;
+        margin-right: 5%;
     }
 
     .skill-card {
-        padding: 1.2rem;
+        width: 100%;
+        padding: 20px;
     }
 
-    footer.footer {
+    .footer {
         flex-direction: column;
-        justify-content: center;
         text-align: center;
         padding: 1.5rem 1rem;
         font-size: 0.8rem;
@@ -378,25 +367,13 @@ canvas {
         font-size: 1.8rem;
     }
 
-    .Subtitel {
-        width: 50%;
-        font-size: 0.8rem;
+    .beschrijving {
+        margin-left: 10%;
+        margin-right: 10%;
     }
 
     .socials {
-        left: 0;
-        width: 100%;
-        display: flex;
-        justify-content: center;
         gap: 2rem;
-    }
-
-    .Beschrijving {
-        font-size: 1.2rem;
-        line-height: 1.8rem;
-        color: rgb(180, 180, 180);
-        margin-left: 10%;
-        margin-right: 10%;
     }
 
     .media {
@@ -404,46 +381,28 @@ canvas {
     }
 
     .skills-grid {
-        margin: 5% 10%;
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        gap: 1.5rem;
+        margin-left: 5%;
+        margin-right: 5%;
     }
 
     .skill-card {
-        padding: 1.5rem;
-    }
-
-    footer.footer {
-        flex-direction: row;
-        justify-content: center;
-        padding: 1.2rem 2rem;
+        width: 280px;
+        padding: 25px;
     }
 }
 
-/* 🖥️ DESKTOP: vanaf 992px */
 @media (min-width: 992px) {
     .profiel h1 {
         font-size: 2.2rem;
     }
 
-    .Beschrijving {
-        font-size: 1.2rem;
-        line-height: 1.8rem;
-        color: rgb(180, 180, 180);
-        margin-left: 10%;
-        margin-right: 10%;
-    }
-
-    .skills-grid {
-        margin: 5% 20%;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    .beschrijving {
+        margin-left: 15%;
+        margin-right: 15%;
     }
 
     .skill-card {
-        padding: 2rem;
-    }
-
-    footer.footer {
-        font-size: 0.9rem;
+        width: 320px;
+        padding: 30px;
     }
 }
