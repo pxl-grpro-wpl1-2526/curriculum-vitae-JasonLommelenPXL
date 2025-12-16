@@ -25,6 +25,7 @@ body {
     font-size: 14px;
     font-weight: bold;
     border-bottom: 1px solid rgba(0, 255, 0, 0.2);
+    list-style: none;
 }
 
 .background {
@@ -52,6 +53,7 @@ body {
     padding: 14px;
     text-decoration: none;
     transition: color 0.3s;
+    list-style: none;
 }
 
 .selection:hover,
@@ -278,12 +280,22 @@ section {
         height: auto;
         text-align: center;
         padding: 10px 0;
+        list-style: none;
+    }
+
+    .navbar li {
+        list-style: none;
+        margin: 0;
+        padding: 0;
     }
 
     .navbar > .left,
     .navbar > .right {
         margin: 0;
         padding: 5px 0;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
     }
 
     .navbar > .right {
@@ -294,6 +306,13 @@ section {
     .navbar a {
         padding: 8px 10px;
         font-size: 12px;
+        list-style: none;
+    }
+
+    .navbar li {
+        list-style: none;
+        margin: 0;
+        padding: 0;
     }
 
     .profielfoto {
@@ -362,6 +381,14 @@ section {
         flex-wrap: wrap;
         justify-content: center;
         font-size: 13px;
+        list-style: none;
+        height: 18vh;
+    }
+
+    .navbar li {
+        list-style: none;
+        margin: 0;
+        padding: 0;
     }
 
     .profielfoto {
@@ -421,7 +448,6 @@ section {
     align-items: center;
 }
 
-
 table {
     table-layout: fixed;
     margin-top: 50px;
@@ -432,24 +458,12 @@ table {
     width: 550px;
 }
 
-.left {
-    text-align: center;
-
-}
-.center {
-    text-align: center;
-}
-.right {
-    text-align: center;
-}
-.start {
-    text-align: center;
-}
-.end {
+.left, .center, .right, .start, .end {
     text-align: center;
 }
 
-.top {
+.top
+{
     vertical-align: top;
 }
 .middle {
@@ -459,10 +473,84 @@ table {
     vertical-align: bottom;
 }
 
-td:nth-child(even) {
+.tabel .vertical td:nth-child(even) {
     background: rgba(0, 200, 0, 0.4);
 }
 
-td:nth-child(odd)   {
+.tabel .vertical td:nth-child(odd) {
     background: rgba(102, 46, 143, 0.5);
+}
+
+.taalmobile {
+    display: none;
+    width: min(550px, 100%);
+    margin-top: 24px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.taalkaart,
+.taal-card {
+    padding: 14px 16px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.taalmobile .taalkaart:nth-child(1),
+.taalmobile .taal-card:nth-child(1) {
+    background: rgba(102, 46, 143, 0.5);
+}
+
+.taalmobile .taalkaart:nth-child(2),
+.taalmobile .taal-card:nth-child(2) {
+    background: rgba(0, 200, 0, 0.4);
+}
+
+.taalmobile .taalkaart:nth-child(3),
+.taalmobile .taal-card:nth-child(3) {
+    background: rgba(102, 46, 143, 0.5);
+}
+
+.taalnaam {
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.taalkwaliteit {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.taalinfo {
+    line-height: 1.4;
+}
+
+@media (max-width: 767px) {
+    .taalmobile {
+        display: flex;
+    }
+    .vertical
+    {
+        display: none;
+    }
+
+    .tabel {
+        height: auto;
+        padding: 24px 0;
+    }
+
+    .tabel .titel:nth-of-type(2) {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) {
+    .taalmobile {
+        display: none;
+    }
+    .vertical {
+        display: table;
+    }
 }

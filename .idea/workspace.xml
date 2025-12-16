@@ -4,13 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ad36ecbf-9b32-4f60-8e62-6e6d56cfdf8a" name="Changes" comment="**WEB-2**&#10;+&#10;**WEB-3**&#10;+&#10;**WEB-04** + **WEB-05** + &#10;**WEB-06 ** + &#10;**WEB-07** + **WEB-08** + **WEB-09** +&#10;**WEB-10** + **WEB-11** + **WEB 13**">
-      <change afterPath="$PROJECT_DIR$/Images/StellarBackground.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tabel.html" afterDir="false" />
+    <list default="true" id="ad36ecbf-9b32-4f60-8e62-6e6d56cfdf8a" name="Changes" comment="**WEB-04**">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Images/coolbackgrounds-particles-stellar.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tabel.html" beforeDir="false" afterPath="$PROJECT_DIR$/tabel.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,6 +53,7 @@
   "keyToString": {
     "DefaultHtmlFileTemplate": "HTML File",
     "JavaScript Debug.index.html.executor": "Run",
+    "JavaScript Debug.tabel.html.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -104,7 +102,7 @@
       <workItem from="1765286257750" duration="212000" />
       <workItem from="1765534400690" duration="256000" />
       <workItem from="1765736451856" duration="3879000" />
-      <workItem from="1765888183635" duration="6026000" />
+      <workItem from="1765888183635" duration="8245000" />
     </task>
     <task id="LOCAL-00001" summary="**WEB-01** &#9;&#10;De Vereiste inhoud is aanwezig.">
       <option name="closed" value="true" />
@@ -186,7 +184,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765739638264</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="**WEB-04**">
+      <option name="closed" value="true" />
+      <created>1765894799903</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1765894799903</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -198,7 +204,8 @@
     <MESSAGE value="**WEB-03** Wanneer de gebruiker klikt op de profielfoto opent jouw LinkedIn-profiel in een apart tabblad van de browser." />
     <MESSAGE value="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**" />
     <MESSAGE value="**WEB-2**&#10;+&#10;**WEB-3**&#10;+&#10;**WEB-04** + **WEB-05** + &#10;**WEB-06 ** + &#10;**WEB-07** + **WEB-08** + **WEB-09** +&#10;**WEB-10** + **WEB-11** + **WEB 13**" />
-    <option name="LAST_COMMIT_MESSAGE" value="**WEB-2**&#10;+&#10;**WEB-3**&#10;+&#10;**WEB-04** + **WEB-05** + &#10;**WEB-06 ** + &#10;**WEB-07** + **WEB-08** + **WEB-09** +&#10;**WEB-10** + **WEB-11** + **WEB 13**" />
+    <MESSAGE value="**WEB-04**" />
+    <option name="LAST_COMMIT_MESSAGE" value="**WEB-04**" />
   </component>
   <component name="XDebuggerManager">
     <watches-manager>
