@@ -4,8 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ad36ecbf-9b32-4f60-8e62-6e6d56cfdf8a" name="Changes" comment="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**">
+    <list default="true" id="ad36ecbf-9b32-4f60-8e62-6e6d56cfdf8a" name="Changes" comment="**WEB-2**&#10;+&#10;**WEB-3**&#10;+&#10;**WEB-04** + **WEB-05** + &#10;**WEB-06 ** + &#10;**WEB-07** + **WEB-08** + **WEB-09** +&#10;**WEB-10** + **WEB-11** + **WEB 13**">
+      <change afterPath="$PROJECT_DIR$/Images/StellarBackground.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tabel.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/coolbackgrounds-particles-stellar.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
@@ -17,9 +20,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="CSS File" />
         <option value="JavaScript File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -49,29 +52,37 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;disable.download.node.interpreter.editor.notification&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/jason/Documents/PXL-Werkplekken/online_curriculum_vitae&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;fileTemplates&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.index.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "disable.download.node.interpreter.editor.notification": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/jason/Documents/PXL-Werkplekken/online_curriculum_vitae/Images",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "fileTemplates",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\jason\Documents\PXL-Werkplekken\online_curriculum_vitae\Images" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\jason\Documents\PXL-Werkplekken\online_curriculum_vitae\Images" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -92,7 +103,8 @@
       <workItem from="1765209002985" duration="7088000" />
       <workItem from="1765286257750" duration="212000" />
       <workItem from="1765534400690" duration="256000" />
-      <workItem from="1765736451856" duration="2807000" />
+      <workItem from="1765736451856" duration="3879000" />
+      <workItem from="1765888183635" duration="6026000" />
     </task>
     <task id="LOCAL-00001" summary="**WEB-01** &#9;&#10;De Vereiste inhoud is aanwezig.">
       <option name="closed" value="true" />
@@ -166,7 +178,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765218327775</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="**WEB-2**&#10;+&#10;**WEB-3**&#10;+&#10;**WEB-04** + **WEB-05** + &#10;**WEB-06 ** + &#10;**WEB-07** + **WEB-08** + **WEB-09** +&#10;**WEB-10** + **WEB-11** + **WEB 13**">
+      <option name="closed" value="true" />
+      <created>1765739638264</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1765739638264</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -177,7 +197,8 @@
     <MESSAGE value="**WEB-02** Wanneer de gebruiker over de profielfoto beweegt (hover), verschijnt een schaduw achter de foto." />
     <MESSAGE value="**WEB-03** Wanneer de gebruiker klikt op de profielfoto opent jouw LinkedIn-profiel in een apart tabblad van de browser." />
     <MESSAGE value="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**" />
-    <option name="LAST_COMMIT_MESSAGE" value="**WEB-04** + **WEB-05** + **WEB-09** + **WEB-06** + **WEB-07** + **WEB 13**" />
+    <MESSAGE value="**WEB-2**&#10;+&#10;**WEB-3**&#10;+&#10;**WEB-04** + **WEB-05** + &#10;**WEB-06 ** + &#10;**WEB-07** + **WEB-08** + **WEB-09** +&#10;**WEB-10** + **WEB-11** + **WEB 13**" />
+    <option name="LAST_COMMIT_MESSAGE" value="**WEB-2**&#10;+&#10;**WEB-3**&#10;+&#10;**WEB-04** + **WEB-05** + &#10;**WEB-06 ** + &#10;**WEB-07** + **WEB-08** + **WEB-09** +&#10;**WEB-10** + **WEB-11** + **WEB 13**" />
   </component>
   <component name="XDebuggerManager">
     <watches-manager>

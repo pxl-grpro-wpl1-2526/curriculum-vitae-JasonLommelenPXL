@@ -27,6 +27,12 @@ body {
     border-bottom: 1px solid rgba(0, 255, 0, 0.2);
 }
 
+.background {
+    background-image: url("../Images/StellarBackground.png");
+    background-size: cover;
+    background-position: center;
+}
+
 .navbar > .left {
     display: flex;
     list-style: none;
@@ -53,7 +59,7 @@ body {
     color: rgba(0, 200, 0, 1);
 }
 
-header {
+.header {
     position: relative;
     min-height: 100vh;
 }
@@ -403,6 +409,60 @@ section {
 
     .skill-card {
         width: 320px;
-        padding: 30px;
+       padding: 30px;
     }
+}
+
+.tabel {
+    height: 88vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+table {
+    table-layout: fixed;
+    margin-top: 50px;
+}
+
+.vertical {
+    height: 200px;
+    width: 550px;
+}
+
+.left {
+    text-align: center;
+
+}
+.center {
+    text-align: center;
+}
+.right {
+    text-align: center;
+}
+.start {
+    text-align: center;
+}
+.end {
+    text-align: center;
+}
+
+.top {
+    vertical-align: top;
+}
+.middle {
+    vertical-align: middle;
+}
+.bottom {
+    vertical-align: bottom;
+}
+
+td:nth-child(even) {
+    background: rgba(0, 200, 0, 0.4);
+}
+
+td:nth-child(odd)   {
+    background: rgba(102, 46, 143, 0.5);
 }
