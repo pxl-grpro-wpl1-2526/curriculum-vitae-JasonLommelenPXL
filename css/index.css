@@ -56,6 +56,87 @@ body {
     list-style: none;
 }
 
+.skill-card .card-flip:hover {
+    transform: rotateY(180deg);
+}
+
+.skill-card.card-flip {
+    position: relative;
+    padding: 0;
+    perspective: 1000px;
+    overflow: hidden;
+}
+
+.skill-card.card-flip .card-inner {
+    position: relative;
+    width: 100%;
+    min-height: 260px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+.skill-card.card-flip:hover .card-inner,
+.skill-card.card-flip:focus .card-inner,
+.skill-card.card-flip:focus-within .card-inner {
+    transform: rotateY(180deg);
+}
+
+.skill-card.card-flip .card-face {
+    position: absolute;
+    inset: 0;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    backface-visibility: hidden;
+    border-radius: inherit;
+}
+
+.skill-card.card-flip .card-back {
+    transform: rotateY(180deg);
+}
+
+.skill-card.card-flip .card-face{
+    justify-content: flex-start;
+}
+
+.skill-card.card-flip .skill-icon{
+    margin-bottom: 0;
+}
+
+.skill-card.card-flip .flip-hint{
+    margin-top: 10px;
+}
+
+.skill-card.card-flip .card-face{
+    padding-top: 26px;
+    gap: 10px;
+}
+
+.skill-card.card-flip .flip-hint {
+    margin-top: auto;
+}
+
+.flip-hint {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(0, 255, 0, 0.25);
+    color: #ffffff;
+    font-size: 0.75rem;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.skill-card.card-flip:focus {
+    outline: 2px solid rgba(0, 255, 0, 0.35);
+    outline-offset: 4px;
+}
+
 .selection:hover,
 .navbar a:hover {
     color: rgba(0, 200, 0, 1);
